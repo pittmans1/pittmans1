@@ -1,4 +1,4 @@
-<h1 align="center">💼 Scott Pittman — Senior Software Engineer</h1>
+<!-- <h1 align="center">💼 Scott Pittman — Senior Software Engineer</h1>
 <h3 align="center">Enterprise Architect • Full‑Stack Developer • System Designer</h3>
 
 ---
@@ -131,3 +131,108 @@
 ## 📬 Contact
 📧 Pittman.a.scott@gmail.com  
 📱 (304)-268-3041
+<h1 align="center">Scott Pittman</h1>
+
+<h3 align="center">Senior Software Engineer · Front-End Platform & AI Products · U.S. Air Force Veteran</h3>
+
+ 
+
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/scott-pittman"><img src="https://img.shields.io/badge/LinkedIn-Scott%20Pittman-blue?style=for-the-badge&logo=linkedin" /></a>
+
+  <a href="mailto:Pittman.a.scott@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+</p>
+
+ 
+
+--- -->
+
+ 
+
+## 👋 About me
+
+I build enterprise learning software at **EY**, on a platform of four applications serving **75+ client organizations**. I like taking slow, fragile or outdated systems and making them fast, modern and easy to use. I build with AI every day, both AI features inside the product and AI coding agents in my own workflow.
+
+ 
+
+Before software, I spent six years in the **U.S. Air Force**, leading maintenance teams responsible for **$605M** in jet engines.
+
+ 
+
+---
+
+ 
+
+## 🏆 Highlights
+
+- ⚡ **100x faster course editor:** rebuilt the platform's content editor in Vue 3, cutting load time for large courses from about **300 seconds to 3 seconds**.
+
+- 🔧 **Sole engineer on two major upgrades:** moved the platform's core apps from Vue 2 to Vue 3 and from the old build system to Vite.
+
+- 🤖 **AI-powered course creation:** shipped AI course outlines, topic suggestions and video-script generation that turn Word and PowerPoint material into ready-to-edit courses.
+
+- 🎬 **Accessible media player built from scratch:** video and audio with synchronized transcripts, captions in multiple languages, audio description and full keyboard support.
+
+- 🔐 **Enterprise sign-in and security:** single sign-on (Azure AD, SAML, OAuth) and multi-factor authentication across several applications.
+
+- 🌍 **Multi-language support:** translation support in two applications, including English, Spanish, French, German and Japanese.
+
+- ✅ **Quality:** hundreds of automated tests, including a large test-coverage push ahead of a framework upgrade.
+
+ 
+
+---
+
+ 
+
+## 🛠️ Tech I work with
+
+<p align="center">
+
+  <img src="https://skillicons.dev/icons?i=vue,react,js,php,laravel,nodejs,vite,html,css,sass,mysql,redis,mongodb,docker,kubernetes,azure,git,github,python,cs,unity" />
+
+</p>
+
+ 
+
+**Also:** CakePHP · Vuex · GSAP · PHPUnit · Containerized services deployed to Kubernetes on Azure · WCAG accessibility · GitHub Copilot and Claude Code agents · LLM integration
+
+ 
+
+---
+
+ 
+
+## 🧭 Background
+
+| | |
+
+|---|---|
+
+| **EY (Ernst & Young)**, Senior Software Engineer | 2022 – Present |
+
+| Software Developer, Elite Property Research, accept.blue and contract work | 2021 – 2022 |
+
+| Teaching Assistant, V-School: mentored 20+ students in full-stack development | 2021 |
+
+| **U.S. Air Force**, Aerospace Propulsion Journeyman / Aviation Mechanic | 2015 – 2021 |
+
+ 
+
+---
+
+ 
+
+## 📌 Projects
+
+*Coming soon: a React and TypeScript synchronized transcript viewer, and an AI course-outline generator.*
+
+ 
+
+---
+
+ 
+
+<p align="center"><i>Most of my professional work is in private company repositories. Happy to talk through it in detail.</i></p>
