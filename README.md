@@ -131,7 +131,8 @@
 ## 📬 Contact
 📧 Pittman.a.scott@gmail.com  
 📱 (304)-268-3041
-<h1 align="center">Scott Pittman</h1>
+--- -->
+ <h1 align="center">Scott Pittman</h1>
 
 <h3 align="center">Senior Software Engineer · Front-End Platform & AI Products · U.S. Air Force Veteran</h3>
 
@@ -143,11 +144,10 @@
 
   <a href="mailto:Pittman.a.scott@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
-</p>
+</p> 
 
  
 
---- -->
 
  
 
@@ -227,7 +227,7 @@ Before software, I spent six years in the **U.S. Air Force**, leading maintenanc
 
 ## 📌 Projects
 
-*Coming soon: a React and TypeScript synchronized transcript viewer, and an AI course-outline generator.*
+*Coming soon: a Cat choas game/Party game*
 
  
 
