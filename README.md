@@ -132,7 +132,7 @@
 📧 Pittman.a.scott@gmail.com  
 📱 (304)-268-3041
 --- -->
- <h1 align="center">Scott Pittman</h1>
+ <!-- <h1 align="center">Scott Pittman</h1>
 
 <h3 align="center">Senior Software Engineer · Full Stack & AI Products · U.S. Air Force Veteran</h3>
 
@@ -231,4 +231,54 @@ Before software, I spent six years in the **U.S. Air Force**, leading maintenanc
 
  
 
-<p align="center"><i>Most of my professional work is in private company repositories. Happy to talk through it in detail.</i></p>
+<p align="center"><i>Most of my professional work is in private company repositories. Happy to talk through it in detail.</i></p> -->
+# Scott Pittman
+**Senior Software Engineer · Front-End Platform & AI Products · U.S. Air Force Veteran**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/scott-pittman)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Pittman.a.scott@gmail.com)
+
+---
+
+### 🚀 About Me
+Senior Software Engineer and U.S. Air Force veteran with **5+ years of software engineering experience**, including **4+ years architecting EY's enterprise learning platform** serving **75+ client environments**. 
+
+I specialize in turning slow, legacy web applications into fast, schema-driven platforms—and using AI coding agents (**GitHub Copilot, Claude Code, Antigravity**) backed by strict automated test suites to ship large-scale migrations and LLM-powered product features at high velocity. Previously led 15+ Air Force technicians responsible for $605M in jet-engine assets.
+
+---
+
+### ⚡ Engineering Highlights
+* **100x Performance Architecture:** Rebuilt EY's main content editor as a schema-driven **Vue 3** application with 28 custom field types, eliminating exponential slowdown and cutting large-course load times from **5 minutes down to 3 seconds**.
+* **Sole Migration Lead (Vue 3 & Vite):** Acted as sole engineer migrating core learner runtime and authoring applications from Vue 2 to **Vue 3** and **Vite**, refactoring Vuex state, remapping schemas, and introducing custom dev middleware.
+* **AI-Native Product & Agent Workflows:** Shipped LLM-powered course generation (outlines, topic suggestions, video scripts, Word/PowerPoint-to-course conversion). Daily user of **GitHub Copilot, Claude Code, and Antigravity** agents—delivering a full editor rewrite in **1 month** backed by **170+ automated tests**.
+* **Custom Media & Accessibility (WCAG 2.1):** Built `ElementPlayer` (~2,500 lines) from scratch—an accessible video/audio player with GSAP scrubber, interactive VTT transcripts with live auto-scroll, audio-description switching, and full ARIA/keyboard support.
+* **Enterprise Identity & Security:** Implemented **Azure AD SSO**, **SAML 2.0**, OAuth/OIDC, and multi-factor authentication (MFA) with a Dockerized local SAML IdP for E2E testing; hardened apps against XSS, ReDoS, and template injection.
+* **Global Internationalization (i18n):** Engineered 5-language support (EN, ES, FR, DE, JA) and 4-language CakePHP 5 support, extracting 1,600+ strings with locale-detection middleware.
+
+---
+
+### 🛠️ Tech Stack
+
+<img src="https://skillicons.dev/icons?i=vue,react,js,php,laravel,nodejs,vite,html,css,sass,mysql,redis,mongodb,docker,kubernetes,azure,git,github,python,cs,unity" />
+
+* **Front End:** Vue 3 (Composition & Options APIs, render functions), Vuex, React, Angular, JavaScript (ES6+), HTML5, SCSS, GSAP, WCAG 2.1 / ARIA, i18n
+* **Back End & Data:** PHP 8, Laravel, CakePHP 4/5, Node.js/Express, REST APIs, Queue Workers, MySQL, MongoDB, Redis
+* **AI & Agentic Tooling:** LLM Feature Integration, Prompt Design, GitHub Copilot, Claude Code, Antigravity
+* **Cloud, Auth & Testing:** Azure (AD/SSO, Blob Storage, AKS, DevOps), Docker, SAML 2.0, OAuth/OIDC, MFA, PHPUnit, PHPStan, Node Test Runner
+
+---
+
+### 📋 Background
+
+| Role | Organization | Timeline |
+| :--- | :--- | :--- |
+| **Senior Software Engineer** *(Promoted from SWE)* | EY (Ernst & Young) | 2022 – Present |
+| **Software Developer** | Elite Property Research · accept.blue · Contract | 2021 – 2022 |
+| **Full-Stack Teaching Assistant** | V-School | 2021 |
+| **Aerospace Propulsion Journeyman** | United States Air Force | 2015 – 2021 |
+
+---
+
+### 🧪 Projects
+* **Enterprise Learning Suite (EY):** Primary architectural work lives in private enterprise repositories powering 75+ client environments.
+* **In Development:** *Catastrophe* — a multiplayer party game.
