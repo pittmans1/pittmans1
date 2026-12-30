@@ -134,7 +134,7 @@
 --- -->
  <h1 align="center">Scott Pittman</h1>
 
-<h3 align="center">Senior Software Engineer · Front-End Platform & AI Products · U.S. Air Force Veteran</h3>
+<h3 align="center">Senior Software Engineer · Full Stack & AI Products · U.S. Air Force Veteran</h3>
 
  
 
