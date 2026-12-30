@@ -207,7 +207,6 @@ Before software, I spent six years in the **U.S. Air Force**, leading maintenanc
 
 ## 🧭 Background
 
-
 | **EY (Ernst & Young)**, Senior Software Engineer | 2022 – Present |
 
 | Software Developer, Elite Property Research, accept.blue and contract work | 2021 – 2022 |
